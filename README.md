@@ -90,17 +90,8 @@ The layout emphasizes readability, accessibility, and simple navigation.
 
 ## Project Structure
 
-```text
-NihonngoHelper/
-├── index.html              # Main entry page
-├── css/
-│   └── style.css           # Global styles and layout design
-├── js/
-│   └── main.js             # Interactive logic
-├── assets/
-│   ├── images/             # Background images and UI resources
-│   └── icons/              # Icon assets
-└── README.md               # Project documentation
+
+
 # NihonngoHelper - 日语网页学习助手
 
 A clean and modern **Japanese Learning Web Assistant** with a minimalist Japanese-style interface.
