@@ -1,0 +1,122 @@
+[
+    {
+        "title": "半沢直樹",
+        "title_chinese": "半泽直树",
+        "type": "drama",
+        "level": "N2",
+        "description": "讲述银行员半泽直树在职场中与腐败上司斗争的故事，充满商务日语和职场用语。",
+        "difficulty": "较难",
+        "learning_points": "商务日语、敬语、职场用语、银行术语",
+        "image_url": "",
+        "year": 2013,
+        "rating": "9.2"
+    },
+    {
+        "title": "おしん",
+        "title_chinese": "阿信",
+        "type": "drama",
+        "level": "N3",
+        "description": "日本国民剧，讲述女性阿信一生的奋斗故事，语速较慢，适合中级学习者。",
+        "difficulty": "中等",
+        "learning_points": "日常会话、昭和时代用语、感情表达",
+        "image_url": "",
+        "year": 1983,
+        "rating": "8.8"
+    },
+    {
+        "title": "進撃の巨人",
+        "title_chinese": "进击的巨人",
+        "type": "anime",
+        "level": "N3",
+        "description": "人类与巨人的战争故事，台词充满力量感，适合学习表达决心和情感的句子。",
+        "difficulty": "中等",
+        "learning_points": "战斗用语、情感表达、命令句型",
+        "image_url": "",
+        "year": 2013,
+        "rating": "9.0"
+    },
+    {
+        "title": "となりのトトロ",
+        "title_chinese": "龙猫",
+        "type": "anime",
+        "level": "N5",
+        "description": "宫崎骏经典作品，语速慢、用词简单，非常适合日语初学者。",
+        "difficulty": "简单",
+        "learning_points": "基础词汇、家庭用语、自然描述",
+        "image_url": "",
+        "year": 1988,
+        "rating": "9.1"
+    },
+    {
+        "title": "鬼滅の刃",
+        "title_chinese": "鬼灭之刃",
+        "type": "anime",
+        "level": "N3",
+        "description": "大正时代背景的鬼杀队故事，包含大量古风日语和武士用语。",
+        "difficulty": "中等",
+        "learning_points": "古风日语、武士用语、情感表达、大正时代词汇",
+        "image_url": "",
+        "year": 2019,
+        "rating": "9.0"
+    },
+    {
+        "title": "コードブルー",
+        "title_chinese": "Code Blue",
+        "type": "drama",
+        "level": "N2",
+        "description": "医疗题材剧，包含大量医学术语和紧急情况下的日语表达。",
+        "difficulty": "较难",
+        "learning_points": "医疗用语、紧急状况表达、团队协作用语",
+        "image_url": "",
+        "year": 2008,
+        "rating": "8.7"
+    },
+    {
+        "title": "ちびまる子ちゃん",
+        "title_chinese": "樱桃小丸子",
+        "type": "anime",
+        "level": "N5",
+        "description": "日本国民动漫，描绘小学生日常生活，用语简单自然，非常适合初学者。",
+        "difficulty": "简单",
+        "learning_points": "日常会话、学校用语、家庭表达、儿童语言",
+        "image_url": "",
+        "year": 1990,
+        "rating": "8.5"
+    },
+    {
+        "title": "名探偵コナン",
+        "title_chinese": "名侦探柯南",
+        "type": "anime",
+        "level": "N3",
+        "description": "推理题材动漫，包含丰富的推理用语和日常会话，适合中级学习者。",
+        "difficulty": "中等",
+        "learning_points": "推理用语、日常会话、敬语表达",
+        "image_url": "",
+        "year": 1996,
+        "rating": "8.8"
+    },
+    {
+        "title": "逃げるは恥だが役に立つ",
+        "title_chinese": "逃避虽可耻但有用",
+        "type": "drama",
+        "level": "N3",
+        "description": "轻松的恋爱喜剧，对话自然流畅，适合学习现代日语口语表达。",
+        "difficulty": "中等",
+        "learning_points": "现代口语、恋爱表达、职场用语",
+        "image_url": "",
+        "year": 2016,
+        "rating": "8.9"
+    },
+    {
+        "title": "千と千尋の神隠し",
+        "title_chinese": "千与千寻",
+        "type": "anime",
+        "level": "N4",
+        "description": "宫崎骏奇幻杰作，语言丰富多样，包含神话用语和日常表达的混合。",
+        "difficulty": "初中级",
+        "learning_points": "神话用语、礼貌表达、情感词汇",
+        "image_url": "",
+        "year": 2001,
+        "rating": "9.3"
+    }
+]

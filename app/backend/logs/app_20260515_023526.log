@@ -1,0 +1,52 @@
+2026-05-15 02:35:26,432 - main - INFO - === Logging system initialized ===
+2026-05-15 02:35:26,433 - main - INFO - Log file: logs/app_20260515_023526.log
+2026-05-15 02:35:26,433 - main - INFO - Log level: INFO
+2026-05-15 02:35:26,434 - main - INFO - Timestamp: 20260515_023526
+2026-05-15 02:35:27,736 - main - INFO - Included router: routers.aihub.router
+2026-05-15 02:35:27,775 - main - INFO - Included router: routers.auth.router
+2026-05-15 02:35:27,822 - main - INFO - Included router: routers.daily_sentences.router
+2026-05-15 02:35:27,891 - main - INFO - Included router: routers.grammar_items.router
+2026-05-15 02:35:27,893 - main - INFO - Included router: routers.health.router
+2026-05-15 02:35:27,958 - main - INFO - Included router: routers.media_recommendations.router
+2026-05-15 02:35:27,984 - main - INFO - Included router: routers.settings.router
+2026-05-15 02:35:28,028 - main - INFO - Included router: routers.storage.router
+2026-05-15 02:35:28,084 - main - INFO - Included router: routers.study_goals.router
+2026-05-15 02:35:28,094 - main - INFO - Included router: routers.user.router
+2026-05-15 02:35:28,155 - main - INFO - Included router: routers.vocabulary_items.router
+2026-05-15 02:35:28,157 - main - INFO - === Application startup initiated ===
+2026-05-15 02:35:28,157 - services.database - INFO - Ignore creating tables
+2026-05-15 02:35:28,158 - services.mock_data - INFO - Ignore initialize data
+2026-05-15 02:35:28,158 - services.auth - INFO - Ignore initialize admin
+2026-05-15 02:35:28,158 - main - INFO - === Application startup completed successfully ===
+2026-05-15 02:35:33,243 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-05-15 02:35:33,248 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-05-15 02:35:33,248 - core.database - WARNING - Database session maker not available, attempting lazy initialization...
+2026-05-15 02:35:33,249 - core.database - WARNING - Database not initialized, attempting lazy initialization...
+2026-05-15 02:35:33,249 - core.database - INFO - Starting database initialization...
+2026-05-15 02:35:33,250 - core.config - DEBUG - Read dynamic attribute database_url from environment variable DATABASE_URL
+2026-05-15 02:35:33,250 - core.database - INFO - Normalizing database URL for async compatibility...
+2026-05-15 02:35:33,251 - core.database - INFO - Creating async database engine...
+2026-05-15 02:35:33,252 - core.database - INFO - Using QueuePool with connection pooling for non-Lambda environment
+2026-05-15 02:35:33,517 - core.database - INFO - Database engine created successfully
+2026-05-15 02:35:33,518 - core.database - INFO - Creating async session maker...
+2026-05-15 02:35:33,518 - core.database - INFO - Async session maker created successfully
+2026-05-15 02:35:33,520 - core.database - INFO - Database connection initialized successfully
+2026-05-15 02:35:33,521 - core.database - DEBUG - [DB_OP] Starting create_tables
+2026-05-15 02:35:33,521 - core.database - INFO - 🔧 Starting table creation...
+2026-05-15 02:35:33,526 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-05-15 02:35:35,156 - core.database - INFO - Tables initialized successfully
+2026-05-15 02:35:35,159 - core.database - DEBUG - [DB_OP] Create tables completed in 1.6375s
+2026-05-15 02:35:35,223 - core.database - INFO - Lazy database initialization completed successfully
+2026-05-15 02:35:35,226 - core.database - DEBUG - [DB_OP] Database session created successfully in 1.9782s
+2026-05-15 02:35:35,228 - routers.daily_sentences - DEBUG - Querying daily_sentencess: query=None, sort=None, skip=0, limit=50, fields=None
+2026-05-15 02:35:35,815 - routers.daily_sentences - DEBUG - Found 10 daily_sentencess
+2026-05-15 02:35:35,816 - core.database - DEBUG - [DB_OP] Database session cleanup after 2.5683s
+2026-05-15 02:35:36,007 - core.database - DEBUG - [DB_OP] Starting get_db session creation
+2026-05-15 02:35:36,008 - core.database - DEBUG - [DB_OP] Database session created successfully in 0.0012s
+2026-05-15 02:35:36,008 - routers.daily_sentences - DEBUG - Querying daily_sentencess: query=None, sort=None, skip=0, limit=50, fields=None
+2026-05-15 02:35:36,391 - routers.daily_sentences - DEBUG - Found 10 daily_sentencess
+2026-05-15 02:35:36,392 - core.database - DEBUG - [DB_OP] Database session cleanup after 0.3851s
+2026-05-15 02:39:12,368 - services.database - DEBUG - [DB_OP] Starting database close
+2026-05-15 02:39:12,435 - core.database - INFO - Database connection closed and engine disposed
+2026-05-15 02:39:12,436 - services.database - INFO - Database connections closed
+2026-05-15 02:39:12,436 - services.database - DEBUG - [DB_OP] Database close completed in 0.0678s

@@ -1,0 +1,37 @@
+{
+    "title": "daily_sentences",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "japanese": {
+            "type": "string",
+            "description": "Japanese sentence"
+        },
+        "reading": {
+            "type": "string",
+            "description": "Reading in hiragana"
+        },
+        "chinese": {
+            "type": "string",
+            "description": "Chinese translation"
+        },
+        "level": {
+            "type": "string",
+            "description": "JLPT level"
+        },
+        "category": {
+            "type": "string",
+            "description": "Category: daily/proverb/anime/drama"
+        }
+    },
+    "required": [
+        "id",
+        "japanese",
+        "reading",
+        "chinese",
+        "level"
+    ]
+}

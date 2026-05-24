@@ -1,0 +1,57 @@
+{
+    "title": "media_recommendations",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "title": {
+            "type": "string",
+            "description": "Title in Japanese"
+        },
+        "title_chinese": {
+            "type": "string",
+            "description": "Title in Chinese"
+        },
+        "type": {
+            "type": "string",
+            "description": "Type: drama/anime/movie"
+        },
+        "level": {
+            "type": "string",
+            "description": "JLPT level"
+        },
+        "description": {
+            "type": "string",
+            "description": "Description in Chinese"
+        },
+        "difficulty": {
+            "type": "string",
+            "description": "Difficulty rating"
+        },
+        "learning_points": {
+            "type": "string",
+            "description": "Key learning points"
+        },
+        "image_url": {
+            "type": "string",
+            "description": "Cover image URL"
+        },
+        "year": {
+            "type": "integer",
+            "description": "Release year"
+        },
+        "rating": {
+            "type": "string",
+            "description": "Rating"
+        }
+    },
+    "required": [
+        "id",
+        "title",
+        "type",
+        "level",
+        "description"
+    ]
+}

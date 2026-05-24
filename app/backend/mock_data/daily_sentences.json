@@ -1,0 +1,72 @@
+[
+    {
+        "japanese": "継続は力なり",
+        "reading": "けいぞくはちからなり",
+        "chinese": "坚持就是力量",
+        "level": "N3",
+        "category": "proverb"
+    },
+    {
+        "japanese": "七転び八起き",
+        "reading": "ななころびやおき",
+        "chinese": "七次跌倒八次爬起，越挫越勇",
+        "level": "N3",
+        "category": "proverb"
+    },
+    {
+        "japanese": "今日も一日頑張ろう！",
+        "reading": "きょうもいちにちがんばろう",
+        "chinese": "今天也要努力一整天！",
+        "level": "N5",
+        "category": "daily"
+    },
+    {
+        "japanese": "夢は必ず叶う",
+        "reading": "ゆめはかならずかなう",
+        "chinese": "梦想一定会实现",
+        "level": "N4",
+        "category": "daily"
+    },
+    {
+        "japanese": "一期一会",
+        "reading": "いちごいちえ",
+        "chinese": "一生一次的相遇，珍惜每一次缘分",
+        "level": "N2",
+        "category": "proverb"
+    },
+    {
+        "japanese": "花より団子",
+        "reading": "はなよりだんご",
+        "chinese": "比起赏花更想吃团子，务实重于形式",
+        "level": "N3",
+        "category": "proverb"
+    },
+    {
+        "japanese": "明日は明日の風が吹く",
+        "reading": "あしたはあしたのかぜがふく",
+        "chinese": "明天的事明天再说，船到桥头自然直",
+        "level": "N3",
+        "category": "proverb"
+    },
+    {
+        "japanese": "日本語の勉強は楽しい",
+        "reading": "にほんごのべんきょうはたのしい",
+        "chinese": "学习日语很有趣",
+        "level": "N5",
+        "category": "daily"
+    },
+    {
+        "japanese": "少しずつ上手になっている",
+        "reading": "すこしずつじょうずになっている",
+        "chinese": "正在一点一点地进步",
+        "level": "N4",
+        "category": "daily"
+    },
+    {
+        "japanese": "知らぬが仏",
+        "reading": "しらぬがほとけ",
+        "chinese": "不知者无罪，眼不见心不烦",
+        "level": "N2",
+        "category": "proverb"
+    }
+]

@@ -1,0 +1,31 @@
+{
+    "title": "study_goals",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "goal_text": {
+            "type": "string",
+            "description": "Goal description"
+        },
+        "is_completed": {
+            "type": "boolean",
+            "description": "Whether completed"
+        },
+        "goal_date": {
+            "type": "string",
+            "description": "Date for the goal"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID"
+        }
+    },
+    "required": [
+        "id",
+        "goal_text",
+        "user_id"
+    ]
+}

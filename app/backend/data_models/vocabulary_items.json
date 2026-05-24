@@ -1,0 +1,58 @@
+{
+    "title": "vocabulary_items",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "word": {
+            "type": "string",
+            "description": "Japanese word (kanji/kana)"
+        },
+        "reading": {
+            "type": "string",
+            "description": "Furigana/reading in hiragana"
+        },
+        "meaning": {
+            "type": "string",
+            "description": "Chinese meaning"
+        },
+        "level": {
+            "type": "string",
+            "description": "JLPT level: N1/N2/N3/N4/N5"
+        },
+        "part_of_speech": {
+            "type": "string",
+            "description": "Part of speech"
+        },
+        "example_sentence": {
+            "type": "string",
+            "description": "Example sentence in Japanese"
+        },
+        "example_meaning": {
+            "type": "string",
+            "description": "Example sentence meaning in Chinese"
+        },
+        "is_favorite": {
+            "type": "boolean",
+            "description": "Whether marked as favorite"
+        },
+        "is_learned": {
+            "type": "boolean",
+            "description": "Whether marked as learned"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID"
+        }
+    },
+    "required": [
+        "id",
+        "word",
+        "reading",
+        "meaning",
+        "level",
+        "user_id"
+    ]
+}

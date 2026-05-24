@@ -1,0 +1,54 @@
+{
+    "title": "grammar_items",
+    "type": "object",
+    "properties": {
+        "id": {
+            "type": "integer",
+            "description": "Primary key, auto-increment"
+        },
+        "pattern": {
+            "type": "string",
+            "description": "Grammar pattern"
+        },
+        "title": {
+            "type": "string",
+            "description": "Grammar title"
+        },
+        "explanation": {
+            "type": "string",
+            "description": "Explanation in Chinese"
+        },
+        "level": {
+            "type": "string",
+            "description": "JLPT level: N1/N2/N3/N4/N5"
+        },
+        "example_sentence": {
+            "type": "string",
+            "description": "Example sentence"
+        },
+        "example_meaning": {
+            "type": "string",
+            "description": "Example meaning in Chinese"
+        },
+        "is_favorite": {
+            "type": "boolean",
+            "description": "Whether marked as favorite"
+        },
+        "is_learned": {
+            "type": "boolean",
+            "description": "Whether marked as learned"
+        },
+        "user_id": {
+            "type": "string",
+            "description": "User ID"
+        }
+    },
+    "required": [
+        "id",
+        "pattern",
+        "title",
+        "explanation",
+        "level",
+        "user_id"
+    ]
+}

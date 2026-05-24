@@ -1,0 +1,22 @@
+2026-05-15 02:35:01,619 - main - INFO - === Logging system initialized ===
+2026-05-15 02:35:01,619 - main - INFO - Log file: logs/app_20260515_023501.log
+2026-05-15 02:35:01,619 - main - INFO - Log level: INFO
+2026-05-15 02:35:01,619 - main - INFO - Timestamp: 20260515_023501
+2026-05-15 02:35:02,932 - main - INFO - Included router: routers.aihub.router
+2026-05-15 02:35:02,964 - main - INFO - Included router: routers.auth.router
+2026-05-15 02:35:03,060 - main - INFO - Included router: routers.daily_sentences.router
+2026-05-15 02:35:03,168 - main - INFO - Included router: routers.grammar_items.router
+2026-05-15 02:35:03,171 - main - INFO - Included router: routers.health.router
+2026-05-15 02:35:03,268 - main - INFO - Included router: routers.media_recommendations.router
+2026-05-15 02:35:03,295 - main - INFO - Included router: routers.settings.router
+2026-05-15 02:35:03,350 - main - INFO - Included router: routers.storage.router
+2026-05-15 02:35:03,586 - main - INFO - Included router: routers.study_goals.router
+2026-05-15 02:35:03,598 - main - INFO - Included router: routers.user.router
+2026-05-15 02:35:03,793 - main - INFO - Included router: routers.vocabulary_items.router
+2026-05-15 02:35:05,941 - watchfiles.main - DEBUG - 1 change detected: {(<Change.added: 1>, '/workspace/app/backend/logs/app_20260515_023505.log')}
+2026-05-15 02:35:06,293 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260515_023501.log')}
+2026-05-15 02:35:06,644 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260515_023501.log')}
+2026-05-15 02:35:06,995 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260515_023501.log')}
+2026-05-15 02:35:07,348 - watchfiles.main - DEBUG - 1 change detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260515_023501.log')}
+2026-05-15 02:35:07,699 - watchfiles.main - DEBUG - 2 changes detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260515_023505.log'), (<Change.modified: 2>, '/workspace/app/backend/logs/app_20260515_023501.log')}
+2026-05-15 02:35:08,050 - watchfiles.main - DEBUG - 2 changes detected: {(<Change.modified: 2>, '/workspace/app/backend/logs/app_20260515_023505.log'), (<Change.modified: 2>, '/workspace/app/backend/logs/app_20260515_023501.log')}

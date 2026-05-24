@@ -1,0 +1,22 @@
+2026-05-15 02:20:01,075 - main - INFO - === Logging system initialized ===
+2026-05-15 02:20:01,075 - main - INFO - Log file: logs/app_20260515_022001.log
+2026-05-15 02:20:01,076 - main - INFO - Log level: INFO
+2026-05-15 02:20:01,076 - main - INFO - Timestamp: 20260515_022001
+2026-05-15 02:20:02,990 - main - INFO - Included router: routers.aihub.router
+2026-05-15 02:20:03,020 - main - INFO - Included router: routers.auth.router
+2026-05-15 02:20:03,024 - main - INFO - Included router: routers.health.router
+2026-05-15 02:20:03,054 - main - INFO - Included router: routers.settings.router
+2026-05-15 02:20:03,110 - main - INFO - Included router: routers.storage.router
+2026-05-15 02:20:03,124 - main - INFO - Included router: routers.user.router
+2026-05-15 02:20:03,126 - main - INFO - === Application startup initiated ===
+2026-05-15 02:20:03,126 - services.database - INFO - Ignore creating tables
+2026-05-15 02:20:03,127 - services.mock_data - INFO - Ignore initialize data
+2026-05-15 02:20:03,127 - services.auth - INFO - Ignore initialize admin
+2026-05-15 02:20:03,127 - main - INFO - === Application startup completed successfully ===
+2026-05-15 02:32:57,579 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-05-15 02:32:57,597 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-05-15 02:34:24,676 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-05-15 02:34:24,687 - dependencies.auth - DEBUG - Authentication required for request GET /api/v1/auth/me
+2026-05-15 02:34:49,015 - services.database - DEBUG - [DB_OP] Starting database close
+2026-05-15 02:34:49,015 - services.database - INFO - Database connections closed
+2026-05-15 02:34:49,016 - services.database - DEBUG - [DB_OP] Database close completed in 0.0009s
